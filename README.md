@@ -1,5 +1,11 @@
 # Tender Translation KLD
 
+## Agent Skill / 智能体技能
+
+这是一个面向 Codex/AI agent 工作流的 agent skill。`SKILL.md` 定义了触发场景、执行步骤、QA 规则和不可跳过的交付检查，脚本目录提供 agent 可调用的自动化实现。
+
+This repository is an agent skill for Codex/AI-agent workflows. `SKILL.md` defines when to use it, the required execution workflow, QA rules, and delivery checks; the scripts provide the automation an agent can run.
+
 ## 中文简介
 
 `tender-translation-kld` 是面向工程、油气和采购标书场景的低自由度翻译 Skill。它用于将法语或英语标书 Word 文档（`.docx`）以及 HTML 文件（`.html` / `.htm`）翻译为中文，同时尽量保留原始结构、编号、表格、页眉页脚和用户可见的 HTML 属性。
