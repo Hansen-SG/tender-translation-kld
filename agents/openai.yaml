@@ -1,0 +1,7 @@
+interface:
+  display_name: "Tender Translation KLD"
+  short_description: "FR/EN tender translation for DOCX and HTML with QA"
+  default_prompt: "Use $tender-translation-kld to translate a French or English tender Word (.docx) or HTML (.html/.htm) file into Chinese while preserving structure, enforcing term consistency, and reporting QA findings before delivery."
+
+policy:
+  allow_implicit_invocation: true
